@@ -73,7 +73,7 @@
 % Corrections du rapport de la directrice du 17/11/2026 : en bleu tant que \corrmarkstrue.
 % \corrmarksfalse avant la soumission : tout repasse en noir.
 \newif\ifcorrmarks
-\corrmarkstrue
+\corrmarksfalse
 \definecolor{corrcolor}{RGB}{0,90,200}
 \newcommand{\corr}[1]{\ifcorrmarks\textcolor{corrcolor}{#1}\else#1\fi}
 \newenvironment{corrbloc}{\par\ifcorrmarks\color{corrcolor}\fi}{\par}
